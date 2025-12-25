@@ -1,6 +1,6 @@
 pages:
   script:
-    - echo "Déploiement automatique sur GitLab Pages"
+    - echo "Deploiement GitLab Pages"
   artifacts:
     paths:
       - .
