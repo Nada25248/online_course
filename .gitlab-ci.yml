@@ -1,8 +1,15 @@
+image: alpine:latest
+
 pages:
+  stage: deploy
   script:
-    - echo "Deploiement GitLab Pages"
+    - echo "Copie des fichiers dans public/"
+    - mkdir -p public
+    - cp -r * public/ 2>/dev/null || true
+    - cp -r .*.yml public/ 2>/dev/null || true
+    - cp -r .*.yaml public/ 2>/dev/null || true
   artifacts:
     paths:
-      - .
+      - public
   only:
     - main
